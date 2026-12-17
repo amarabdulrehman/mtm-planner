@@ -1,5 +1,13 @@
 # MTM Planner
 
+[![Tests](https://github.com/amarabdulrehman/mtm-planner/actions/workflows/test.yml/badge.svg)](https://github.com/amarabdulrehman/mtm-planner/actions/workflows/test.yml)
+[![Live demo](https://img.shields.io/badge/live%20demo-mtm--planner.vercel.app-000?logo=vercel)](https://mtm-planner.vercel.app)
+![Node](https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-2%20model%20calls%20per%20plan-4285F4?logo=googlegemini&logoColor=white)
+
+![MTM Planner: a valid plan for 120 students, 30 teams and 4 hours, with all 7 checks passing](public/assets/app-preview.jpg)
+
+
 Reads a pack of messages (emails, WhatsApp texts, notices, in English or Roman Urdu) and plans a 4-hour hackathon: **venue, schedule, food, judging, budget**. Built at MTM Version 2.0, GDGoC CUI Wah.
 
 
@@ -18,6 +26,7 @@ npm run plan -- pack.txt        # first run: plans from every message
 npm run plan -- new-message.txt # every later message: same command, updates the plan
 npm run ui                      # http://localhost:4321  plan, checks, messages, trace, outbox
 npm run reset                   # start over with a new pack
+npm test                        # 16 tests on the plain-code core (facts, timeline, planner, checks); no API key needed
 ```
 
 Each run prints the trace and saves `out/plan.md`, `out/trace.txt` (all runs), `out/outbox.txt` (reply drafts), `out/submission.txt` (plan + full trace + outbox, the file to upload) and `out/state.json`.

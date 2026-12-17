@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "plan": "node plan.mjs",
+    "test": "node --test test/*.test.mjs",
     "ui": "node ui/server.mjs",
     "reset": "node -e \"require('fs').rmSync('out',{recursive:true,force:true});console.log('State cleared')\""
   },
